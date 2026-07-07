@@ -1,0 +1,21 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "vite",
+  "regions": ["iad1"],
+  "env": {
+    "VITE_STRIPE_PUBLIC_KEY": {
+      "description": "Stripe public key for payments"
+    },
+    "VITE_HUGGINGFACE_API_KEY": {
+      "description": "Hugging Face API key for AI features"
+    },
+    "VITE_OPENAI_API_KEY": {
+      "description": "OpenAI API key (optional)"
+    },
+    "VITE_ADSENSE_ID": {
+      "description": "Google AdSense ID"
+    }
+  }
+}
