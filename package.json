@@ -22,7 +22,11 @@
     "lucide-react": "^0.294.0",
     "recharts": "^2.10.3",
     "tesseract.js": "^5.0.4",
-    "color-thief-ts": "^1.5.0"
+    "color-thief-ts": "^1.5.0",
+    "docx": "^8.5.0",
+    "xlsx": "^0.18.5",
+    "@stripe/react-stripe-js": "^2.4.0",
+    "@stripe/stripe-js": "^2.2.3"
   },
   "devDependencies": {
     "@types/react": "^18.2.37",
